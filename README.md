@@ -37,3 +37,7 @@ Telegram-бот для приватного использования: помо
 - account_name TEXT
 - login TEXT
 - password TEXT
+
+## Лицензия
+
+Copyright 2026 berlonak. Распространяется по лицензии [Apache License 2.0](LICENSE).
